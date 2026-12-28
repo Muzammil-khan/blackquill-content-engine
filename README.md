@@ -1,3 +1,5 @@
+<img src=".claude-plugin/icon.png" alt="BlackQuill logo: a white letter B with a quill" width="120">
+
 # BlackQuill content engine for Claude
 
 A Claude plugin that takes a content request through the steps a good content team would: a brief, your brand voice, research, strategy, headline testing, drafting, fact-checking, QA scoring, compliance and platform formatting. You get a finished piece to approve, with anything unverified pointed out.
