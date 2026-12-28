@@ -54,6 +54,16 @@ Just ask, or start with `/blackquill:content-engine`.
 
 It supports LinkedIn, X posts and threads, Instagram, Facebook, blog and SEO articles, Medium, Ghost, WordPress, Webflow, newsletters, landing pages, video scripts and podcast notes. You can add your own formats in `.blackquill/playbooks.json`.
 
+## What it runs, reads and sends
+
+- **Runs:** one readable Python script, `skills/content-engine/scripts/bq.py`. It uses only the standard library, installs nothing, makes no network requests and changes no files. It reads the bundled rules and the files it is pointed at, then prints a result. There are no hooks, background processes or MCP servers.
+- **Saves:** brand profiles, drafts, research and reviews, as plain files in `.blackquill/` in your project. They stay there until you delete them. The plugin's author receives nothing: no analytics, no accounts, no tracking.
+- **Looks things up:** Claude may search the web and open pages to research a topic, check a claim or read a website you name. Search terms can include your topic or brand name. It may also use tools you have connected, such as a keyword tool. All of this goes through Claude's own tools and permissions.
+- **Publishes:** nothing, unless you ask Claude to post through a tool you have connected.
+- **Your own custom stages** can tell Claude to send content to another service. None are included, and Claude is told to say what would be sent and where, and to get your yes, the first time.
+
+Avoid putting confidential or personal information in brand profiles unless you are happy for it to be used in content.
+
 ## Limits
 
 - It doesn't publish or schedule anything.
