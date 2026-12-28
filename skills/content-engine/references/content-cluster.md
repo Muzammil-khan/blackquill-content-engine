@@ -2,14 +2,14 @@
 
 ## Plan a cluster
 
-From a pillar topic, plan the pillar page and about 8 supporting pieces (or as many as asked).
+Load the brand (see `brand.md`). From a pillar topic, plan the pillar page and about 8 supporting pieces (or as many as asked).
 
 - **Pillar:** what the page covers, and what it leaves to the supporting pieces
 - **Supporting topics:** each answers a distinct search need. Two that would rank for the same query are one piece
 - **Why this structure:** how it builds authority on the topic
 - **Links:** a table of from, to, anchor text, and where the link would sit naturally
 
-Use a connected keyword tool for real demand if there is one. Suggest an order to write them in, and offer to run the first through the pipeline as `seo_blog`.
+Use a connected keyword tool for real demand if there is one. Save as `.blackquill/clusters/<slug>.md`. Suggest an order to write them in, and offer to run the first through the pipeline as `seo_blog`.
 
 ## Suggest internal links
 

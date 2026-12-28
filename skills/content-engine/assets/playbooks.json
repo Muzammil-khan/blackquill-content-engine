@@ -488,12 +488,12 @@
     "min_length": 400,
     "max_length": 2000,
     "hard_limit": false,
-    "draft_format": "Sections in order: HERO (headline + subheadline), VALUE (3 benefit bullets), HOW IT WORKS (3 steps), PROOF (testimonial placeholder), CTA (button text + supporting copy).",
+    "draft_format": "Sections in order: HERO (headline + subheadline), VALUE (3 benefit bullets), HOW IT WORKS (3 steps, only if you know them), PROOF (real testimonial or number, only if there is one; otherwise a concrete example of the problem or the product at work), CTA (button text + supporting copy).",
     "beats": [
       "Hero — headline + subheadline (what + for whom)",
       "Value proposition — 3 benefit bullets",
-      "How it works — 3 steps",
-      "Social proof — testimonial or stat placeholder",
+      "How it works — 3 steps, only if known",
+      "Proof — real testimonial or stat, otherwise a concrete worked example",
       "CTA — button text + urgency/reassurance copy"
     ],
     "structure": [

@@ -1,13 +1,13 @@
 ---
 name: content-engine
-description: BlackQuill, a brand-aware content engine that takes a request to publish-ready content through brief, brand voice, research, SEO, strategy, headline testing, drafting, fact-check, QA scoring, compliance and platform formatting. Use it whenever the user wants marketing or editorial content written, improved or planned, even if they don't name BlackQuill, including LinkedIn, X, Instagram or Facebook posts, threads, blog and SEO articles, newsletters, landing pages, video scripts and podcast notes. Also use it to set up or import a brand voice, plan a campaign or content calendar, build an email drip sequence or topic cluster, audit or score existing content, check claims or advertising compliance, repurpose a piece for another channel, tailor it to personas, localize it for a market, or write an image brief.
+description: BlackQuill, a brand-aware content engine that writes, checks and plans content in the brand's voice, with research, fact-checking, QA scoring and compliance. Use it whenever the user wants marketing or editorial content written, improved, checked or planned, even if they don't name BlackQuill, and always when the project has a .blackquill folder. Covers social posts and threads, blog and SEO articles, newsletters, email sequences (onboarding, drip, nurture, launch, win-back), landing pages, press releases, video scripts and podcast notes. Also use it to fact-check a draft or check the facts and claims in a file before it goes out, review advertising compliance, audit or score existing content, set up a brand voice, plan a campaign, content calendar or topic cluster, repurpose a piece for another channel, tailor it to personas, localize it for a market, or write an image brief.
 ---
 
 # BlackQuill content engine
 
 Good content is a process rather than one prompt: understand the brand, find real evidence, choose an angle, draft, then check the draft against rules that can't be argued with. You are the orchestrator. Each stage below has a reference file holding that specialist's instructions. Read a stage's file when you reach it, and only for the stages you run.
 
-`<skill>` below means the directory this file is in.
+`<skill>` below means the directory this file is in. Open the plugin's files with your file-reading tool, several at once, instead of `cat`, `ls` or `cd` in a shell: the plugin usually sits outside the user's project, where shell access is often blocked. Run the script as one plain command with its full path, from the user's folder, with no variables or chained commands.
 
 ## Pick the route
 
@@ -46,7 +46,7 @@ Run it start to finish without stopping for approval between stages. The user ap
 
 If `.blackquill/stages/` exists, the user has added their own stages: read `references/custom-stages.md` before you start.
 
-If the user asks for something quick, run stages 1, 2, 5, 7 and 11 with the final `check`, and say which checks were skipped.
+Only if the user asks for something quick, run stages 1, 2, 5, 7 and 11 with the final `check`, and say which checks were skipped. Compliance (stage 10) is never one of them: a short post for a regulated brand carries the same risk as a long one.
 
 **The review loop (stages 7 to 9).** After each draft, do the fact check and QA, then run the gate:
 

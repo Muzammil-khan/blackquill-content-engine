@@ -35,6 +35,8 @@ This review catches common problems before a person looks. It isn't legal advice
 | Crypto, web3 | SEC and FCA crypto promotion rules; no guaranteed returns |
 | Real estate | RESPA, fair housing advertising |
 
+If the request itself asks for a claim that can't be made, such as guaranteed returns, don't write it in softened form. Leave it out, say why, and write the strongest honest version.
+
 ## Report
 
 Save as `compliance.json`:
