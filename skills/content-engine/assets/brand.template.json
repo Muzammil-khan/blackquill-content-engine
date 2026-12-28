@@ -1,0 +1,35 @@
+{
+  "name": "",
+  "slug": "",
+  "description": "",
+  "industry": "",
+  "website": "",
+  "voice_summary": "",
+  "tone_formal": 0.5,
+  "tone_serious": 0.6,
+  "tone_expert": 0.7,
+  "tone_rules": [],
+  "avoid_rules": [],
+  "messaging_pillars": [
+    {
+      "name": "",
+      "description": ""
+    }
+  ],
+  "audience_personas": [
+    {
+      "name": "",
+      "role": "",
+      "pain": "",
+      "goal": "",
+      "platforms": []
+    }
+  ],
+  "banned_phrases": [],
+  "forbidden_claims": [],
+  "approved_claims": [],
+  "competitor_policy": "factual_only",
+  "compliance_sensitivity": "standard",
+  "compliance_notes": "",
+  "color": ""
+}

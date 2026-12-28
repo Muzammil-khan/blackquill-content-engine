@@ -1,0 +1,72 @@
+{
+  "linkedin": {
+    "question": 0.85,
+    "statement": 0.9,
+    "statistic": 0.95,
+    "contrast": 0.88,
+    "story": 0.8
+  },
+  "blog": {
+    "question": 0.8,
+    "statement": 0.85,
+    "statistic": 0.9,
+    "contrast": 0.85,
+    "story": 0.88
+  },
+  "twitter_x": {
+    "question": 0.88,
+    "statement": 0.92,
+    "statistic": 0.9,
+    "contrast": 0.85,
+    "story": 0.7
+  },
+  "email": {
+    "question": 0.92,
+    "statement": 0.85,
+    "statistic": 0.88,
+    "contrast": 0.9,
+    "story": 0.83
+  },
+  "facebook": {
+    "question": 0.8,
+    "statement": 0.85,
+    "statistic": 0.82,
+    "contrast": 0.78,
+    "story": 0.9
+  },
+  "instagram": {
+    "question": 0.82,
+    "statement": 0.8,
+    "statistic": 0.78,
+    "contrast": 0.75,
+    "story": 0.92
+  },
+  "landing_page": {
+    "question": 0.75,
+    "statement": 0.95,
+    "statistic": 0.92,
+    "contrast": 0.88,
+    "story": 0.78
+  },
+  "video": {
+    "question": 0.9,
+    "statement": 0.85,
+    "statistic": 0.88,
+    "contrast": 0.85,
+    "story": 0.92
+  },
+  "podcast": {
+    "question": 0.88,
+    "statement": 0.82,
+    "statistic": 0.85,
+    "contrast": 0.8,
+    "story": 0.95
+  },
+  "default": {
+    "question": 0.83,
+    "statement": 0.87,
+    "statistic": 0.88,
+    "contrast": 0.83,
+    "story": 0.83
+  }
+}

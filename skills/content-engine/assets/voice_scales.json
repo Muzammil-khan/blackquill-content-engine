@@ -1,0 +1,83 @@
+{
+  "formality": [
+    {
+      "min": 0.0,
+      "label": "casual",
+      "instruction": "Write in a casual, relaxed tone. Contractions are encouraged. Use everyday language, first-person voice, and conversational phrasing. Avoid formal titles or stiff sentence structures."
+    },
+    {
+      "min": 0.2,
+      "label": "conversational",
+      "instruction": "Write in a friendly, approachable tone. Contractions are fine. Use clear everyday language without being overly formal. First-person voice is natural here."
+    },
+    {
+      "min": 0.45,
+      "label": "balanced",
+      "instruction": "Balance professional clarity with approachable warmth. Contractions are acceptable when they improve flow. Avoid jargon, but don't over-simplify. Aim for readable professionalism."
+    },
+    {
+      "min": 0.65,
+      "label": "professional",
+      "instruction": "Use a polished, professional register. Prefer complete sentences. Contractions are acceptable only when they genuinely improve readability. Avoid slang and colloquialisms. Use professional titles when addressing roles."
+    },
+    {
+      "min": 0.82,
+      "label": "formal",
+      "instruction": "Maintain a formal, authoritative register throughout. Use complete sentences. Avoid contractions, slang, and informal phrasing. Prefer precise vocabulary. Address roles and titles formally."
+    }
+  ],
+  "seriousness": [
+    {
+      "min": 0.0,
+      "label": "playful",
+      "instruction": "Embrace humour, wit, and playful language. Metaphors, wordplay, and light-hearted asides are welcome. The tone should feel energetic and fun."
+    },
+    {
+      "min": 0.25,
+      "label": "light",
+      "instruction": "Keep the tone upbeat and positive. Occasional humour or warmth is fine, but keep it tasteful. Avoid heavy or overly serious language."
+    },
+    {
+      "min": 0.5,
+      "label": "neutral",
+      "instruction": "Maintain a measured, even tone. Avoid extremes — neither overly serious nor flippant. Some warmth is fine, but humour should be subtle if present at all."
+    },
+    {
+      "min": 0.72,
+      "label": "serious",
+      "instruction": "Keep the tone measured and substantive. Avoid jokes, memes, exaggerated hype, or playful metaphors. The reader should feel the content is credible and considered."
+    },
+    {
+      "min": 0.88,
+      "label": "very serious",
+      "instruction": "Maintain a strictly professional, serious tone. No humour, no playful language, no informal asides. Every sentence should carry weight and purpose."
+    }
+  ],
+  "expertise": [
+    {
+      "min": 0.0,
+      "label": "beginner-friendly",
+      "instruction": "Write for a general audience with no domain knowledge. Explain every term. Use analogies and everyday examples. Avoid jargon entirely — if a technical term is unavoidable, define it immediately."
+    },
+    {
+      "min": 0.25,
+      "label": "accessible",
+      "instruction": "Assume a curious but non-specialist reader. Use plain language. Introduce domain terms with brief explanations. Favour concrete examples over abstract concepts."
+    },
+    {
+      "min": 0.5,
+      "label": "informed",
+      "instruction": "Assume a business-aware reader who understands general concepts. Use domain terms when useful, but briefly explain specialised or technical concepts on first use."
+    },
+    {
+      "min": 0.72,
+      "label": "professional",
+      "instruction": "Write for practitioners and experienced professionals. Use domain terminology confidently. Do not over-explain fundamentals. Respect the reader's expertise."
+    },
+    {
+      "min": 0.88,
+      "label": "expert",
+      "instruction": "Write for domain experts and specialists. Use precise technical vocabulary without definition. Reference frameworks, methodologies, and industry-standard concepts directly. Depth and specificity are more valuable than accessibility."
+    }
+  ]
+}

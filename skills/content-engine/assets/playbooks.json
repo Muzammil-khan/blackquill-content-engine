@@ -1,0 +1,593 @@
+{
+  "linkedin_post": {
+    "label": "LinkedIn Post",
+    "channel": "linkedin",
+    "unit": "chars",
+    "min_length": 300,
+    "max_length": 3000,
+    "hard_limit": true,
+    "draft_format": "150–250 words. Short punchy paragraphs (1–3 lines). No markdown headers. Hook in the very first line. Space for 3–5 hashtags at the end.",
+    "beats": [
+      "Hook line — scroll-stopper, bold claim or question",
+      "Problem setup — 1–2 lines",
+      "Key insight or payoff",
+      "Evidence or example — 1–2 lines",
+      "CTA or engagement question"
+    ],
+    "structure": [
+      "hook",
+      "context",
+      "key_insight",
+      "practical_takeaway",
+      "soft_cta"
+    ],
+    "tone_rules": [
+      "Lead with a bold, specific first line — no 'I am excited to share'",
+      "Use short paragraphs (1-3 sentences) with line breaks for rhythm",
+      "Be concrete and specific — numbers, names, examples beat generalities",
+      "Close with a perspective or question that invites engagement"
+    ],
+    "avoid_rules": [
+      "Avoid excessive hashtag spam — 3-5 relevant hashtags max at the end",
+      "No markdown headers (##) — use line breaks and white space instead",
+      "No hype phrases: 'game-changing', 'revolutionary', 'synergy'",
+      "Do not open with 'I' — rearrange the sentence"
+    ],
+    "formatting_rules": [
+      "Max 3000 characters total",
+      "First line must be the hook — it appears before 'see more'",
+      "Separate paragraphs with a blank line",
+      "3-5 hashtags placed at the very end on their own line"
+    ],
+    "cta_guidance": "Soft CTA: ask a question, invite a comment, or share a resource link. Avoid hard-sell CTAs."
+  },
+  "twitter_post": {
+    "label": "Twitter / X Post",
+    "channel": "twitter_x",
+    "unit": "chars",
+    "min_length": 60,
+    "max_length": 280,
+    "hard_limit": true,
+    "draft_format": "Single tweet. Maximum 280 characters including spaces. Punchy. 1–2 hashtags max.",
+    "beats": [
+      "Single punchy claim, insight, or question",
+      "Optional: supporting stat or contrast"
+    ],
+    "structure": [
+      "hook_or_claim",
+      "optional_punchline"
+    ],
+    "tone_rules": [
+      "Be direct and punchy — every word must earn its place",
+      "Strong opinions outperform hedged statements on X",
+      "Use plain language — no jargon unless the audience is highly technical"
+    ],
+    "avoid_rules": [
+      "Do not use more than 2 hashtags",
+      "No thread numbering in a single tweet",
+      "Avoid filler phrases: 'Just wanted to say', 'Hot take:'"
+    ],
+    "formatting_rules": [
+      "Hard limit: 280 characters including spaces and URL",
+      "No markdown — plain text only",
+      "1-2 hashtags max, placed at end if used"
+    ],
+    "cta_guidance": "Optional: link or reply prompt. Keep it implicit — state the idea, let the reply come naturally."
+  },
+  "twitter_thread": {
+    "label": "Twitter / X Thread",
+    "channel": "twitter_x",
+    "unit": "chars",
+    "min_length": 560,
+    "max_length": 4200,
+    "hard_limit": false,
+    "draft_format": "Numbered thread. Write each tweet on its own line as '1/' '2/' etc. Each tweet ≤ 280 characters. Last tweet = CTA + [link].",
+    "beats": [
+      "Tweet 1 — hook (the big claim or question)",
+      "Tweets 2–N — one supporting point per tweet, each self-contained",
+      "Final tweet — CTA + link placeholder"
+    ],
+    "structure": [
+      "hook_tweet",
+      "context_tweet",
+      "body_tweets",
+      "summary_tweet",
+      "cta_tweet"
+    ],
+    "tone_rules": [
+      "Tweet 1 is your entire pitch — it must stand alone as compelling",
+      "Each tweet should end with a reason to read the next",
+      "Use concrete examples and numbers where possible"
+    ],
+    "avoid_rules": [
+      "Do not pad threads with filler tweets",
+      "Each tweet must be ≤ 280 characters",
+      "Do not duplicate ideas across tweets"
+    ],
+    "formatting_rules": [
+      "Number tweets: 1/ 2/ 3/ … N/",
+      "Each individual tweet ≤ 280 characters",
+      "Last tweet: summarise + CTA + link placeholder"
+    ],
+    "cta_guidance": "Final tweet: 'If this was useful, follow for more [topic]. Link in bio for [resource].'"
+  },
+  "blog_post": {
+    "label": "Blog Post",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 800,
+    "max_length": 3000,
+    "hard_limit": false,
+    "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+    "beats": [
+      "Hook intro — establish the tension or surprising claim",
+      "Problem or background context",
+      "Core insight / thesis",
+      "Section 1 — main point with example",
+      "Section 2 — supporting point",
+      "Section 3 — counter or nuance (optional)",
+      "Practical takeaway / how-to",
+      "Conclusion + CTA"
+    ],
+    "structure": [
+      "headline",
+      "intro_hook",
+      "h2_sections",
+      "conclusion",
+      "cta"
+    ],
+    "tone_rules": [
+      "Open with a hook: question, statistic, or provocative claim",
+      "Use H2 headings every 300-400 words to aid scannability",
+      "Support every claim with evidence or example",
+      "Write for the reader who skims first, then reads"
+    ],
+    "avoid_rules": [
+      "No walls of text — maximum 4 sentences per paragraph",
+      "Avoid passive voice in more than 20% of sentences",
+      "No 'In conclusion' — close with a forward-looking statement or CTA"
+    ],
+    "formatting_rules": [
+      "Use ## for H2 headers and ### for H3 subheadings",
+      "Bold key terms with **bold** on first use",
+      "Internal links as [anchor text](url-placeholder)",
+      "Code blocks with triple backticks if technical content"
+    ],
+    "cta_guidance": "End with one clear CTA: subscribe, read related post, download resource, or contact."
+  },
+  "seo_blog": {
+    "label": "SEO Blog Post",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 1200,
+    "max_length": 4000,
+    "hard_limit": false,
+    "draft_format": "Full markdown. 1200–2500 words. Integrate primary keyword in title, intro, and naturally throughout. Use ## headers. FAQ section optional. Meta-friendly intro and conclusion.",
+    "beats": [
+      "SEO intro — keyword in first 100 words, hook immediately after",
+      "What/Why overview",
+      "H2: Main topic 1 — with keyword variant",
+      "H2: Main topic 2",
+      "H2: Main topic 3",
+      "FAQ or common objections",
+      "Conclusion with keyword + CTA"
+    ],
+    "structure": [
+      "h1_title",
+      "intro_with_keyword",
+      "h2_sections_per_serp_intent",
+      "faq_section",
+      "conclusion_with_cta"
+    ],
+    "tone_rules": [
+      "Answer the search intent in the first paragraph",
+      "Use the primary keyword naturally in H1, first paragraph, and at least one H2",
+      "Structure content to match SERP feature opportunities (lists, FAQs, how-to steps)"
+    ],
+    "avoid_rules": [
+      "No keyword stuffing — keyword density < 2%",
+      "Do not write for search engines at the expense of readability",
+      "Avoid thin sections under 100 words unless they are lists"
+    ],
+    "formatting_rules": [
+      "Title as # H1 using primary keyword",
+      "H2 headers targeting secondary keywords or question variants",
+      "Bullet lists or numbered steps for step-by-step content",
+      "FAQ section at the end targeting 'people also ask' queries"
+    ],
+    "cta_guidance": "Include one internal link CTA and one email/resource CTA at the end."
+  },
+  "instagram_caption": {
+    "label": "Instagram Caption",
+    "channel": "instagram",
+    "unit": "chars",
+    "min_length": 100,
+    "max_length": 2200,
+    "hard_limit": true,
+    "draft_format": "Hook sentence first (under 125 chars — this is what shows before 'more'). Then 2–4 lines of value. Line break. 8–15 relevant hashtags.",
+    "beats": [
+      "Hook — first 125 chars (visible before 'more')",
+      "Story or relatable context",
+      "Value or lesson",
+      "CTA — prompt to save, share, or click link in bio",
+      "Hashtag block"
+    ],
+    "structure": [
+      "hook_line",
+      "story_or_value",
+      "cta_or_question",
+      "hashtags"
+    ],
+    "tone_rules": [
+      "First line must hook before 'more' truncation — under 125 characters",
+      "Be conversational and personal — Instagram rewards authenticity",
+      "Emojis are appropriate when they match brand voice"
+    ],
+    "avoid_rules": [
+      "Do not stuff 30 hashtags — 8-15 relevant hashtags in first comment or end",
+      "Avoid corporate-sounding language",
+      "No long unbroken paragraphs"
+    ],
+    "formatting_rules": [
+      "Line breaks between paragraphs for mobile readability",
+      "Hook under 125 characters (visible before 'more')",
+      "Hashtags at the end, separated by a line break"
+    ],
+    "cta_guidance": "Ask a question, invite DMs, or direct to link in bio. Keep it one action."
+  },
+  "email_newsletter": {
+    "label": "Email Newsletter",
+    "channel": "email",
+    "unit": "words",
+    "min_length": 300,
+    "max_length": 1500,
+    "hard_limit": false,
+    "draft_format": "300–600 words. Subject line on first line prefixed 'Subject:'. Short paragraphs. Clear sections. One CTA link in [brackets]. Personal sign-off.",
+    "beats": [
+      "Subject line hook",
+      "Personal opener — why this matters now",
+      "Main content — insight or story",
+      "Key takeaway — the one thing to remember",
+      "CTA — single clear action",
+      "Sign-off — personal, on-brand"
+    ],
+    "structure": [
+      "subject_line_hint",
+      "preheader_hint",
+      "opening",
+      "body_sections",
+      "cta",
+      "sign_off"
+    ],
+    "tone_rules": [
+      "Write to one person — use 'you' throughout",
+      "Subject line determines the open rate — make it specific and intriguing",
+      "Keep it skimmable: short paragraphs, bold key phrases",
+      "Personal sign-off creates relationship (name, not company only)"
+    ],
+    "avoid_rules": [
+      "Avoid spam trigger words: 'FREE', 'Act now', 'Limited time' in all caps",
+      "No more than one primary CTA per email",
+      "Do not open with 'I hope this email finds you well'"
+    ],
+    "formatting_rules": [
+      "Plain text friendly — avoid heavy HTML tables",
+      "Bold key phrases and section headers",
+      "Single CTA link, clearly visible",
+      "PS line for a secondary message if needed"
+    ],
+    "cta_guidance": "One primary CTA as a text link or button. State what happens after the click."
+  },
+  "facebook_post": {
+    "label": "Facebook Post",
+    "channel": "facebook",
+    "unit": "chars",
+    "min_length": 100,
+    "max_length": 1000,
+    "hard_limit": false,
+    "draft_format": "50–100 words. 3–5 sentences. Conversational tone. End with a single question to drive comments. No markdown. 1–2 hashtags max.",
+    "beats": [
+      "Hook statement — punchy, relatable",
+      "Value or insight — 2–3 sentences",
+      "Engagement question — drives comments"
+    ],
+    "structure": [
+      "hook",
+      "story_or_value",
+      "question_or_cta"
+    ],
+    "tone_rules": [
+      "Conversational and community-oriented",
+      "Personal stories and behind-the-scenes content perform well",
+      "End with a question to drive comment engagement"
+    ],
+    "avoid_rules": [
+      "Avoid overly promotional language",
+      "No more than 2 hashtags",
+      "Do not use heavy markdown formatting"
+    ],
+    "formatting_rules": [
+      "Optimal length: 80-500 characters for feed posts",
+      "Plain text — minimal formatting",
+      "1-2 hashtags at end if used"
+    ],
+    "cta_guidance": "Ask a question to drive comments. Link posts perform best as link previews, not text URLs."
+  },
+  "medium_article": {
+    "label": "Medium Article",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 800,
+    "max_length": 3500,
+    "hard_limit": false,
+    "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+    "beats": [
+      "Hook intro — establish the tension or surprising claim",
+      "Problem or background context",
+      "Core insight / thesis",
+      "Section 1 — main point with example",
+      "Section 2 — supporting point",
+      "Section 3 — counter or nuance (optional)",
+      "Practical takeaway / how-to",
+      "Conclusion + CTA"
+    ],
+    "structure": [
+      "headline",
+      "subtitle",
+      "intro",
+      "h2_sections",
+      "pull_quotes",
+      "conclusion",
+      "author_note"
+    ],
+    "tone_rules": [
+      "Medium rewards thoughtful, opinionated essays over listicles",
+      "Pull quotes should surface the most memorable insight",
+      "Author note humanises the piece and builds follower count"
+    ],
+    "avoid_rules": [
+      "Avoid clickbait headlines — Medium readers are discerning",
+      "No keyword stuffing",
+      "Do not start with a dictionary definition"
+    ],
+    "formatting_rules": [
+      "Clean markdown: ## for H2, ### for H3",
+      "Subtitle on second line after main title",
+      "Pull quotes with > blockquote syntax",
+      "Author note at end (italicised)"
+    ],
+    "cta_guidance": "End with a follow prompt and optional link to a newsletter, community, or related piece."
+  },
+  "webflow_blog": {
+    "label": "Webflow Blog",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 600,
+    "max_length": 3000,
+    "hard_limit": false,
+    "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+    "beats": [
+      "Hook intro — establish the tension or surprising claim",
+      "Problem or background context",
+      "Core insight / thesis",
+      "Section 1 — main point with example",
+      "Section 2 — supporting point",
+      "Section 3 — counter or nuance (optional)",
+      "Practical takeaway / how-to",
+      "Conclusion + CTA"
+    ],
+    "structure": [
+      "front_matter",
+      "intro",
+      "h2_sections",
+      "conclusion"
+    ],
+    "tone_rules": [
+      "Structured for SEO and readability — aligns with Webflow CMS best practices",
+      "Write for the target ICP, not for search engines alone"
+    ],
+    "avoid_rules": [
+      "No raw HTML in content field",
+      "Avoid ambiguous front-matter formatting"
+    ],
+    "formatting_rules": [
+      "Front-matter block at top: title, description, tags (YAML-style)",
+      "SEO-structured markdown body",
+      "H2 for main sections, H3 for subsections"
+    ],
+    "cta_guidance": "Internal CTA to related blog content or product page. Use link placeholders for Webflow CMS."
+  },
+  "ghost": {
+    "label": "Ghost Post",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 600,
+    "max_length": 4000,
+    "hard_limit": false,
+    "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+    "beats": [
+      "Hook intro — establish the tension or surprising claim",
+      "Problem or background context",
+      "Core insight / thesis",
+      "Section 1 — main point with example",
+      "Section 2 — supporting point",
+      "Section 3 — counter or nuance (optional)",
+      "Practical takeaway / how-to",
+      "Conclusion + CTA"
+    ],
+    "structure": [
+      "h1_title",
+      "intro",
+      "body_sections",
+      "conclusion",
+      "excerpt"
+    ],
+    "tone_rules": [
+      "Ghost suits long-form newsletters and subscription content",
+      "Voice should be consistent with the publication's tone"
+    ],
+    "avoid_rules": [
+      "No YAML front-matter block",
+      "Avoid inline HTML"
+    ],
+    "formatting_rules": [
+      "Title on first line as # H1 heading",
+      "Clean markdown body — no front-matter",
+      "Internal cards as [card: description]",
+      "Excerpt under 300 characters, at the end, prefixed 'Excerpt:'"
+    ],
+    "cta_guidance": "Subscribe CTA or related post link at the end. Ghost supports native subscription buttons."
+  },
+  "wordpress": {
+    "label": "WordPress Post",
+    "channel": "blog",
+    "unit": "words",
+    "min_length": 600,
+    "max_length": 4000,
+    "hard_limit": false,
+    "draft_format": "HTML-ready content. 800–2000 words. <h2>/<h3> headings, <p> paragraphs. Include concrete examples. End with a clear CTA paragraph.",
+    "beats": [
+      "Hook intro — establish the tension or surprising claim",
+      "Problem or background context",
+      "Core insight / thesis",
+      "Section 1 — main point with example",
+      "Section 2 — supporting point",
+      "Section 3 — counter or nuance (optional)",
+      "Practical takeaway / how-to",
+      "Conclusion + CTA"
+    ],
+    "structure": [
+      "title",
+      "intro",
+      "body_sections",
+      "conclusion",
+      "cta"
+    ],
+    "tone_rules": [
+      "Optimised for readability with proper HTML heading hierarchy",
+      "Use <strong> sparingly for truly critical terms"
+    ],
+    "avoid_rules": [
+      "No raw markdown — use proper HTML tags",
+      "Avoid inline styles",
+      "No URL_PLACEHOLDER where the real URL is known; list any left over for the user"
+    ],
+    "formatting_rules": [
+      "HTML-ready content",
+      "<h2> and <h3> for section headings",
+      "<strong> for emphasis (not bold markdown)",
+      "<a href='URL_PLACEHOLDER'> for links",
+      "Wrap each section in <p> tags"
+    ],
+    "cta_guidance": "CTA as <a href='URL_PLACEHOLDER' class='cta-button'>CTA text</a>."
+  },
+  "landing_page": {
+    "label": "Landing Page",
+    "channel": "landing_page",
+    "unit": "words",
+    "min_length": 400,
+    "max_length": 2000,
+    "hard_limit": false,
+    "draft_format": "Sections in order: HERO (headline + subheadline), VALUE (3 benefit bullets), HOW IT WORKS (3 steps), PROOF (testimonial placeholder), CTA (button text + supporting copy).",
+    "beats": [
+      "Hero — headline + subheadline (what + for whom)",
+      "Value proposition — 3 benefit bullets",
+      "How it works — 3 steps",
+      "Social proof — testimonial or stat placeholder",
+      "CTA — button text + urgency/reassurance copy"
+    ],
+    "structure": [
+      "hero_headline",
+      "subheadline",
+      "value_props",
+      "social_proof",
+      "cta",
+      "faq_or_objections"
+    ],
+    "tone_rules": [
+      "Benefit-first language — lead with outcome, not feature",
+      "Remove every word that does not move the reader toward the CTA",
+      "Address objections proactively — acknowledge doubt before dismissing it"
+    ],
+    "avoid_rules": [
+      "No passive voice in hero section",
+      "Avoid vague superlatives: 'best', 'amazing', 'powerful'",
+      "No long paragraphs in hero section — bullets or short sentences"
+    ],
+    "formatting_rules": [
+      "Hero: one H1 headline + one subheadline sentence",
+      "Value props as 3-column or bulleted benefits list",
+      "One primary CTA button above the fold",
+      "Secondary CTA after social proof section"
+    ],
+    "cta_guidance": "Primary CTA must be specific: 'Start free trial', 'Book a demo', 'Download guide'. Not 'Click here'."
+  },
+  "video_script": {
+    "label": "Video Script",
+    "channel": "video",
+    "unit": "words",
+    "min_length": 300,
+    "max_length": 2500,
+    "hard_limit": false,
+    "draft_format": "Written as spoken dialogue. Mark pauses as [PAUSE]. Mark visuals as [B-ROLL: description]. 150–300 words per minute of video.",
+    "beats": [
+      "Hook — first 10 seconds, big claim or question",
+      "Problem setup — why this matters",
+      "Solution reveal",
+      "Proof/examples — 2–3 specific cases",
+      "CTA — clear next step"
+    ],
+    "structure": [
+      "hook_first_5s",
+      "intro",
+      "main_points",
+      "cta",
+      "outro"
+    ],
+    "tone_rules": [
+      "Write for the ear, not the eye — short sentences, natural speech rhythm",
+      "Hook in the first 5 seconds — state the payoff upfront",
+      "Use direct address ('you') throughout"
+    ],
+    "avoid_rules": [
+      "No long complex sentences — viewer comprehension drops",
+      "Avoid jargon without immediate plain-language follow-up",
+      "No more than 3 main points for videos under 5 minutes"
+    ],
+    "formatting_rules": [
+      "[HOOK] [INTRO] [POINT 1] [POINT 2] [POINT 3] [CTA] [OUTRO] markers",
+      "Indicate pauses: [pause] or (beat)",
+      "Bold key phrases the presenter should emphasise"
+    ],
+    "cta_guidance": "Verbal CTA at 80% through the video + screen CTA at the end. Subscribe/follow/link in description."
+  },
+  "podcast_notes": {
+    "label": "Podcast Notes",
+    "channel": "podcast",
+    "unit": "words",
+    "min_length": 0,
+    "max_length": 0,
+    "hard_limit": false,
+    "draft_format": "Structured talking points. INTRO hook (1 story/question). MAIN POINTS (3–5 with sub-bullets). OUTRO summary + CTA. Not a word-for-word script.",
+    "beats": [
+      "Opening hook — story or provocative question",
+      "Main point 1 — with examples",
+      "Main point 2",
+      "Main point 3",
+      "Key takeaway — synthesise",
+      "Outro + CTA"
+    ],
+    "structure": [
+      "intro_hook",
+      "main_points",
+      "takeaway",
+      "outro_cta"
+    ],
+    "tone_rules": [],
+    "avoid_rules": [],
+    "formatting_rules": [
+      "Talking points with sub-bullets, not a word-for-word script"
+    ],
+    "cta_guidance": "One spoken CTA in the outro."
+  }
+}
