@@ -1,8 +1,8 @@
 <img src=".claude-plugin/icon.png" alt="BlackQuill logo: a white letter B with a quill" width="120">
 
-# BlackQuill content engine for Claude
+# BlackQuill content engine
 
-A Claude plugin that takes a content request through the steps a good content team would: a brief, your brand voice, research, strategy, headline testing, drafting, fact-checking, QA scoring, compliance and platform formatting. You get a finished piece to approve, with anything unverified pointed out.
+A plugin that takes a content request through the steps a good content team would: a brief, your brand voice, research, strategy, headline testing, drafting, fact-checking, QA scoring, compliance and platform formatting. You get a finished piece to approve, with anything unverified pointed out.
 
 No server, database or API keys. It runs inside Claude and keeps its files in a `.blackquill/` folder in your project.
 
@@ -82,12 +82,16 @@ Avoid putting confidential or personal information in brand profiles unless you 
 
 ## Support
 
-For questions, bugs or security concerns, [open an issue](https://github.com/Muzammil-khan/blackquill-content-engine/issues). Issues are public, so leave out private details.
+For questions and bugs, [open an issue](https://github.com/Muzammil-khan/blackquill-content-engine/issues). Issues are public, so leave out private details.
+
+To report a security problem, use the [private report form](https://github.com/Muzammil-khan/blackquill-content-engine/security/advisories/new) instead, so it can be fixed before it is made public.
 
 ## Privacy
 
 The plugin's author receives none of your data. See the [Privacy](PRIVACY.md) page for what is read, what is saved and where it can go.
 
 ## License
+
+BlackQuill is an independent project. It isn't made, sponsored or endorsed by Anthropic.
 
 Copyright 2026 Muzammil Khan. Licensed under the [Apache License 2.0](LICENSE). The license doesn't grant rights to the BlackQuill name or logo.

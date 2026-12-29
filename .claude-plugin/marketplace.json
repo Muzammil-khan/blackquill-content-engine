@@ -1,12 +1,12 @@
 {
   "name": "blackquill",
-  "description": "BlackQuill plugins for Claude",
+  "description": "BlackQuill plugins",
   "owner": { "name": "Muzammil Khan" },
   "plugins": [
     {
       "name": "blackquill",
       "source": "./",
-      "description": "Brand-aware content engine for Claude."
+      "description": "Brand-aware content engine."
     }
   ]
 }
