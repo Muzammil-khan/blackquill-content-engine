@@ -48,8 +48,10 @@ Fields:
 
 Show the user a short summary of the profile and write a sample LinkedIn post of 200 to 300 words in the voice. People recognise their own voice faster than they can describe it. Adjust from their reaction. If the brand setup was only a step on the way to a piece, skip the sample and flag that the profile is a first guess.
 
-## Learning
+## Style examples and rules
 
-- **Approved:** copy `final.md` to `library/<slug>/approved/<run>.md`.
-- **Sent back:** copy the rejected version to `library/<slug>/rejected/<run>.md`, with the user's reason on the first line.
-- **Edited or corrected:** look for the lasting rule behind the change in tone, vocabulary, structure, formality or CTA. "Shorten this" about one paragraph is probably not a rule; replacing "utilize" with "use" twice is. Offer it in 20 words or fewer: "Add to your brand rules: *Prefer 'use' over 'utilize'*?" Add it to `tone_rules`, `avoid_rules` or `banned_phrases` only once the user agrees, since it will shape every later piece. When they have already said it as a rule ("we never say...", "always..."), that is the yes: add it and tell them. Say so too if the profile's own text breaks the new rule.
+These are files in the user's project that they can open, change or delete. They describe the brand's writing, so keep facts about the user themselves out of them. Save only with the user's yes, and say where.
+
+- **Approved:** offer to keep the piece as a style example. On a yes, copy `final.md` to `library/<slug>/approved/<run>.md`.
+- **Sent back:** offer to keep it as an example to avoid. On a yes, copy it to `library/<slug>/rejected/<run>.md`, with the user's reason on the first line.
+- **Edited or corrected:** look for the lasting rule behind the change in tone, vocabulary, structure, formality or CTA. "Shorten this" about one paragraph is probably not a rule; replacing "utilize" with "use" twice is. Offer it in 20 words or fewer: "Add to your brand rules: *Prefer 'use' over 'utilize'*?" Add it to `tone_rules`, `avoid_rules` or `banned_phrases` once the user agrees. When they have already said it as a rule for the brand ("we never say...", "always..."), that is the yes: add it and tell them. Say so too if the profile's own text breaks the new rule.

@@ -14,4 +14,4 @@ Then for each image the piece needs (usually a hero, an inline image and a thumb
 
 Pick images that carry the piece's idea. Handshakes, glowing brains and people pointing at laptops say nothing. Leave out real people's names, real brands and trademarks, and don't show generated images as real customers, products or results.
 
-If an image or design tool is connected, offer to make them. Save as `image_brief.md` in the run folder.
+This stage writes the brief and doesn't generate images. Save as `image_brief.md` in the run folder.

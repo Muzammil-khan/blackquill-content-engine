@@ -9,7 +9,7 @@ Load the brand (see `brand.md`). From a pillar topic, plan the pillar page and a
 - **Why this structure:** how it builds authority on the topic
 - **Links:** a table of from, to, anchor text, and where the link would sit naturally
 
-Use a connected keyword tool for real demand if there is one. Save as `.blackquill/clusters/<slug>.md`. Suggest an order to write them in, and offer to run the first through the pipeline as `seo_blog`.
+If the user asked for keyword data from a tool they have connected, use it. Otherwise plan without it, and offer it at the end. Save as `.blackquill/clusters/<slug>.md`. Suggest an order to write them in, and offer to run the first through the pipeline as `seo_blog`.
 
 ## Suggest internal links
 

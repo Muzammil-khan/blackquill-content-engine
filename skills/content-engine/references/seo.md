@@ -2,7 +2,7 @@
 
 Start from search intent: what does this reader actually want when they type the query? Then plan keywords and an outline that satisfy it. Ranking content that disappoints doesn't keep ranking.
 
-If the user has a keyword tool connected (Ahrefs, Search Console and so on), use it for real volumes and difficulty. If not, look at what currently ranks, and don't quote volumes you don't have.
+Look at what currently ranks, and don't quote search volumes you don't have. If the user asked for keyword data from a tool they have connected, use it. Otherwise finish the plan without it, and mention at the end that you can add real volumes from their tool if they want.
 
 Save as `seo.json`:
 

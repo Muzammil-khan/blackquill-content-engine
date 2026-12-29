@@ -55,8 +55,8 @@ It supports LinkedIn, X posts and threads, Instagram, Facebook, blog and SEO art
 ## What it runs, reads and sends
 
 - **Runs:** no code of its own. The plugin is written instructions and JSON data, with no scripts, hooks, background processes or MCP servers. Claude may use its own tools to search or count the words in a draft, under your usual permissions.
-- **Saves:** brand profiles, drafts, research and reviews, as plain files in `.blackquill/` in your project. They stay there until you delete them. The plugin's author receives nothing: no analytics, no accounts, no tracking.
-- **Looks things up:** Claude may search the web and open pages to research a topic, check a claim or read a website you name. Search terms can include your topic or brand name. It may also use tools you have connected, such as a keyword tool. All of this goes through Claude's own tools and permissions.
+- **Saves:** brand profiles, drafts, research, reviews and, if you agree, style examples, as plain files in `.blackquill/` in your project. They stay there until you delete them. The plugin's author receives nothing: no analytics, no accounts, no tracking.
+- **Looks things up:** Claude may search the web and open pages to research a topic, check a claim or read a website you name. Search terms can include your topic or brand name. It uses tools you have connected, such as a keyword tool, only if you ask or agree. All of this goes through Claude's own tools and permissions.
 - **Publishes:** nothing, unless you ask Claude to post through a tool you have connected.
 - **Your own custom stages** can tell Claude to send content to another service. None are included, and Claude is told to say what would be sent and where, and to get your yes, the first time.
 
@@ -67,7 +67,22 @@ Avoid putting confidential or personal information in brand profiles unless you 
 - It doesn't publish or schedule anything.
 - Claude does the checks itself, so give the final text a read before you publish.
 - QA scores are Claude's judgement. Use them to compare drafts, not to predict results.
-- The compliance review catches common problems. It isn't legal advice.
+- The compliance review catches common problems. It isn't legal advice. Have a qualified person review regulated content, such as finance or health, before you publish it.
+- It writes image briefs. It doesn't generate images.
+
+## Troubleshooting
+
+| Problem | Try this |
+|---|---|
+| Claude answers without using the plugin | Start your message with `/blackquill:content-engine` |
+| It writes in a generic voice | Ask "Set up my brand" and give it your website or a few writing samples |
+| It uses the wrong brand | Name the brand in your request, or check the files in `.blackquill/brands/` |
+| It remembers a style rule you no longer want | Ask Claude to remove it, or delete it from the brand's file |
+| You want to start again | Delete the `.blackquill/` folder |
+
+## Support
+
+For questions, bugs or security concerns, [open an issue](https://github.com/Muzammil-khan/blackquill-content-engine/issues). Issues are public, so leave out private details.
 
 ## Privacy
 
