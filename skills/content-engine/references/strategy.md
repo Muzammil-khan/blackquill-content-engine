@@ -2,7 +2,7 @@
 
 Decide the direction before anyone drafts. Most weak content is well-written text with no angle.
 
-Run `bq.py playbook TYPE` and use its `beats` as the backbone, reshaped to fit the topic. If there is an SEO outline, line the beats up with its headings.
+Read the format's playbook (see "Playbooks" in `SKILL.md`) and use its `beats` as the backbone, reshaped to fit the topic. If there is an SEO outline, line the beats up with its headings.
 
 **The angle** is one specific claim someone could disagree with.
 - Weak: "AI helps businesses."

@@ -1,0 +1,42 @@
+{
+  "label": "SEO Blog Post",
+  "channel": "blog",
+  "unit": "words",
+  "min_length": 1200,
+  "max_length": 4000,
+  "hard_limit": false,
+  "draft_format": "Full markdown. 1200–2500 words. Integrate primary keyword in title, intro, and naturally throughout. Use ## headers. FAQ section optional. Meta-friendly intro and conclusion.",
+  "beats": [
+    "SEO intro — keyword in first 100 words, hook immediately after",
+    "What/Why overview",
+    "H2: Main topic 1 — with keyword variant",
+    "H2: Main topic 2",
+    "H2: Main topic 3",
+    "FAQ or common objections",
+    "Conclusion with keyword + CTA"
+  ],
+  "structure": [
+    "h1_title",
+    "intro_with_keyword",
+    "h2_sections_per_serp_intent",
+    "faq_section",
+    "conclusion_with_cta"
+  ],
+  "tone_rules": [
+    "Answer the search intent in the first paragraph",
+    "Use the primary keyword naturally in H1, first paragraph, and at least one H2",
+    "Structure content to match SERP feature opportunities (lists, FAQs, how-to steps)"
+  ],
+  "avoid_rules": [
+    "No keyword stuffing — keyword density < 2%",
+    "Do not write for search engines at the expense of readability",
+    "Avoid thin sections under 100 words unless they are lists"
+  ],
+  "formatting_rules": [
+    "Title as # H1 using primary keyword",
+    "H2 headers targeting secondary keywords or question variants",
+    "Bullet lists or numbered steps for step-by-step content",
+    "FAQ section at the end targeting 'people also ask' queries"
+  ],
+  "cta_guidance": "Include one internal link CTA and one email/resource CTA at the end."
+}

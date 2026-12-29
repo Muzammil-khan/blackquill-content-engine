@@ -1,0 +1,43 @@
+{
+  "label": "Email Newsletter",
+  "channel": "email",
+  "unit": "words",
+  "min_length": 300,
+  "max_length": 1500,
+  "hard_limit": false,
+  "draft_format": "300–600 words. Subject line on first line prefixed 'Subject:'. Short paragraphs. Clear sections. One CTA link in [brackets]. Personal sign-off.",
+  "beats": [
+    "Subject line hook",
+    "Personal opener — why this matters now",
+    "Main content — insight or story",
+    "Key takeaway — the one thing to remember",
+    "CTA — single clear action",
+    "Sign-off — personal, on-brand"
+  ],
+  "structure": [
+    "subject_line_hint",
+    "preheader_hint",
+    "opening",
+    "body_sections",
+    "cta",
+    "sign_off"
+  ],
+  "tone_rules": [
+    "Write to one person — use 'you' throughout",
+    "Subject line determines the open rate — make it specific and intriguing",
+    "Keep it skimmable: short paragraphs, bold key phrases",
+    "Personal sign-off creates relationship (name, not company only)"
+  ],
+  "avoid_rules": [
+    "Avoid spam trigger words: 'FREE', 'Act now', 'Limited time' in all caps",
+    "No more than one primary CTA per email",
+    "Do not open with 'I hope this email finds you well'"
+  ],
+  "formatting_rules": [
+    "Plain text friendly — avoid heavy HTML tables",
+    "Bold key phrases and section headers",
+    "Single CTA link, clearly visible",
+    "PS line for a secondary message if needed"
+  ],
+  "cta_guidance": "One primary CTA as a text link or button. State what happens after the click."
+}

@@ -18,4 +18,4 @@ Then add a short note on why the sequence is built this way, and what should tak
 
 Don't use false urgency, a fake "Re:" or an invented deadline. Marketing emails need an unsubscribe link and a postal address in most markets; remind the user if their tool doesn't add them.
 
-Save as `.blackquill/runs/<date>-<slug>/sequence.md`, run `bq.py check` on it for banned phrases and claims (ignore its length warning), and do one QA pass over the whole sequence. To redo one email, keep its purpose and place, and write it fresh.
+Save as `.blackquill/runs/<date>-<slug>/sequence.md`, run the phrase and warning checks in `gate.md` on it, and do one QA pass over the whole sequence. To redo one email, keep its purpose and place, and write it fresh.

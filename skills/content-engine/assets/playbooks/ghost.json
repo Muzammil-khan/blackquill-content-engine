@@ -1,0 +1,41 @@
+{
+  "label": "Ghost Post",
+  "channel": "blog",
+  "unit": "words",
+  "min_length": 600,
+  "max_length": 4000,
+  "hard_limit": false,
+  "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+  "beats": [
+    "Hook intro — establish the tension or surprising claim",
+    "Problem or background context",
+    "Core insight / thesis",
+    "Section 1 — main point with example",
+    "Section 2 — supporting point",
+    "Section 3 — counter or nuance (optional)",
+    "Practical takeaway / how-to",
+    "Conclusion + CTA"
+  ],
+  "structure": [
+    "h1_title",
+    "intro",
+    "body_sections",
+    "conclusion",
+    "excerpt"
+  ],
+  "tone_rules": [
+    "Ghost suits long-form newsletters and subscription content",
+    "Voice should be consistent with the publication's tone"
+  ],
+  "avoid_rules": [
+    "No YAML front-matter block",
+    "Avoid inline HTML"
+  ],
+  "formatting_rules": [
+    "Title on first line as # H1 heading",
+    "Clean markdown body — no front-matter",
+    "Internal cards as [card: description]",
+    "Excerpt under 300 characters, at the end, prefixed 'Excerpt:'"
+  ],
+  "cta_guidance": "Subscribe CTA or related post link at the end. Ghost supports native subscription buttons."
+}

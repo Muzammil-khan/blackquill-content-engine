@@ -27,4 +27,4 @@ Save as `qa_v1.json`:
 - **Critical** means it can't go out like this: a banned phrase or a reworded form of one, a forbidden claim, a false statement, a compliance breach. Any critical issue fails the draft.
 - Quote the exact place and give a fix the writer can act on. "Paragraph 3 restates the hook; cut it" helps. "Improve flow" doesn't.
 
-The script works out the overall score. It has to reach 0.75, or 0.80 for brands with `medium` or `custom` compliance sensitivity, or 0.85 for `high`. The user can ask for a stricter bar with `--threshold`.
+Score each dimension on its own merits, before you work out the average. `gate.md` turns the scores into an overall score and compares it with the bar the brand needs, which is 0.75, 0.80 or 0.85 depending on its compliance sensitivity.

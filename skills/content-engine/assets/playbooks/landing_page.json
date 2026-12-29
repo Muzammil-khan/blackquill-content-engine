@@ -1,0 +1,41 @@
+{
+  "label": "Landing Page",
+  "channel": "landing_page",
+  "unit": "words",
+  "min_length": 400,
+  "max_length": 2000,
+  "hard_limit": false,
+  "draft_format": "Sections in order: HERO (headline + subheadline), VALUE (3 benefit bullets), HOW IT WORKS (3 steps, only if you know them), PROOF (real testimonial or number, only if there is one; otherwise a concrete example of the problem or the product at work), CTA (button text + supporting copy).",
+  "beats": [
+    "Hero — headline + subheadline (what + for whom)",
+    "Value proposition — 3 benefit bullets",
+    "How it works — 3 steps, only if known",
+    "Proof — real testimonial or stat, otherwise a concrete worked example",
+    "CTA — button text + urgency/reassurance copy"
+  ],
+  "structure": [
+    "hero_headline",
+    "subheadline",
+    "value_props",
+    "social_proof",
+    "cta",
+    "faq_or_objections"
+  ],
+  "tone_rules": [
+    "Benefit-first language — lead with outcome, not feature",
+    "Remove every word that does not move the reader toward the CTA",
+    "Address objections proactively — acknowledge doubt before dismissing it"
+  ],
+  "avoid_rules": [
+    "No passive voice in hero section",
+    "Avoid vague superlatives: 'best', 'amazing', 'powerful'",
+    "No long paragraphs in hero section — bullets or short sentences"
+  ],
+  "formatting_rules": [
+    "Hero: one H1 headline + one subheadline sentence",
+    "Value props as 3-column or bulleted benefits list",
+    "One primary CTA button above the fold",
+    "Secondary CTA after social proof section"
+  ],
+  "cta_guidance": "Primary CTA must be specific: 'Start free trial', 'Book a demo', 'Download guide'. Not 'Click here'."
+}

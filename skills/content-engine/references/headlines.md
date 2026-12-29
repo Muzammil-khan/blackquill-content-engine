@@ -20,10 +20,23 @@ Score each from 0 to 1 on `specificity`, `curiosity_gap`, `brand_fit`, `platform
 {"variants": [{"headline": "", "type": "statement", "scores": {"specificity": 0.8, "curiosity_gap": 0.7, "brand_fit": 0.9, "platform_fit": 0.8, "angle_alignment": 0.9}, "rationale": "one sentence"}]}
 ```
 
-Then rank them:
+Then rank them. Your scores count for 75%, and how well that hook type tends to do on the channel for 25%:
 
-```
-python <skill>/scripts/bq.py headlines headlines.json --type linkedin_post
-```
+**composite = 0.15 × (the five scores added up) + 0.25 × (the weight below)**
 
-The script blends your scores (75%) with how well each hook type tends to do on that channel (25%). Those channel weights are BlackQuill's editorial judgement, not measured click rates, so don't present the score as a predicted CTR. The top variant replaces `recommended_hook` in the strategy.
+Use the row that matches the playbook's `channel`, or `default` if there isn't one. Add `composite_score` to each variant and sort them, best first.
+
+| Channel | question | statement | statistic | contrast | story |
+|---|---|---|---|---|---|
+| `linkedin` | 0.85 | 0.90 | 0.95 | 0.88 | 0.80 |
+| `blog` | 0.80 | 0.85 | 0.90 | 0.85 | 0.88 |
+| `twitter_x` | 0.88 | 0.92 | 0.90 | 0.85 | 0.70 |
+| `email` | 0.92 | 0.85 | 0.88 | 0.90 | 0.83 |
+| `facebook` | 0.80 | 0.85 | 0.82 | 0.78 | 0.90 |
+| `instagram` | 0.82 | 0.80 | 0.78 | 0.75 | 0.92 |
+| `landing_page` | 0.75 | 0.95 | 0.92 | 0.88 | 0.78 |
+| `video` | 0.90 | 0.85 | 0.88 | 0.85 | 0.92 |
+| `podcast` | 0.88 | 0.82 | 0.85 | 0.80 | 0.95 |
+| `default` | 0.83 | 0.87 | 0.88 | 0.83 | 0.83 |
+
+The weights are BlackQuill's editorial judgement, not measured click rates, so don't present the score as a predicted CTR. If the top two are within 0.01, choose the one that fits the brand better. The top variant replaces `recommended_hook` in the strategy.

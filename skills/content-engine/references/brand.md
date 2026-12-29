@@ -8,9 +8,19 @@ Look in `.blackquill/brands/`. One profile: use it. Several: use the one the use
 
 Then:
 
-1. Run `bq.py voice BRAND.json`. Its numbered output is the brand's writing rules. Keep them in view while drafting and reviewing.
+1. Turn the profile into writing rules, as below. Keep them in view while drafting and reviewing.
 2. Read up to three pieces on the nearest topics or formats in `library/<slug>/approved/` and copy their style. Read up to two in `library/<slug>/rejected/` and avoid what got them sent back.
 3. Pick the persona and the messaging pillars that fit this piece. A short post can carry one pillar well and three badly.
+
+## Writing rules
+
+Read `<skill>/assets/voice_scales.json`. It turns the three sliders into instructions: `tone_formal` uses `formality`, `tone_serious` uses `seriousness` and `tone_expert` uses `expertise`. On each scale, take the last step whose `min` is not above the brand's value. So a `tone_formal` of 0.7 is "professional", which starts at 0.65. If a slider is missing, use 0.5, 0.6 and 0.7 in that order.
+
+Follow those three instructions along with:
+
+- every entry in `tone_rules` and `avoid_rules`
+- `banned_phrases` (never use), `forbidden_claims` (never make) and `approved_claims` (can use confidently)
+- `competitor_policy`: `never` means no mention by name or implication; `factual_only`, the default, means strictly factual, verifiable statements with no disparagement; `freely` means mentions are fine if accurate and professional
 
 ## Build a profile
 

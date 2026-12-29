@@ -1,0 +1,38 @@
+{
+  "label": "Instagram Caption",
+  "channel": "instagram",
+  "unit": "chars",
+  "min_length": 100,
+  "max_length": 2200,
+  "hard_limit": true,
+  "draft_format": "Hook sentence first (under 125 chars — this is what shows before 'more'). Then 2–4 lines of value. Line break. 8–15 relevant hashtags.",
+  "beats": [
+    "Hook — first 125 chars (visible before 'more')",
+    "Story or relatable context",
+    "Value or lesson",
+    "CTA — prompt to save, share, or click link in bio",
+    "Hashtag block"
+  ],
+  "structure": [
+    "hook_line",
+    "story_or_value",
+    "cta_or_question",
+    "hashtags"
+  ],
+  "tone_rules": [
+    "First line must hook before 'more' truncation — under 125 characters",
+    "Be conversational and personal — Instagram rewards authenticity",
+    "Emojis are appropriate when they match brand voice"
+  ],
+  "avoid_rules": [
+    "Do not stuff 30 hashtags — 8-15 relevant hashtags in first comment or end",
+    "Avoid corporate-sounding language",
+    "No long unbroken paragraphs"
+  ],
+  "formatting_rules": [
+    "Line breaks between paragraphs for mobile readability",
+    "Hook under 125 characters (visible before 'more')",
+    "Hashtags at the end, separated by a line break"
+  ],
+  "cta_guidance": "Ask a question, invite DMs, or direct to link in bio. Keep it one action."
+}

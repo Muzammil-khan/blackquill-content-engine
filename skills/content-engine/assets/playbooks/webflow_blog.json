@@ -1,0 +1,39 @@
+{
+  "label": "Webflow Blog",
+  "channel": "blog",
+  "unit": "words",
+  "min_length": 600,
+  "max_length": 3000,
+  "hard_limit": false,
+  "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+  "beats": [
+    "Hook intro — establish the tension or surprising claim",
+    "Problem or background context",
+    "Core insight / thesis",
+    "Section 1 — main point with example",
+    "Section 2 — supporting point",
+    "Section 3 — counter or nuance (optional)",
+    "Practical takeaway / how-to",
+    "Conclusion + CTA"
+  ],
+  "structure": [
+    "front_matter",
+    "intro",
+    "h2_sections",
+    "conclusion"
+  ],
+  "tone_rules": [
+    "Structured for SEO and readability — aligns with Webflow CMS best practices",
+    "Write for the target ICP, not for search engines alone"
+  ],
+  "avoid_rules": [
+    "No raw HTML in content field",
+    "Avoid ambiguous front-matter formatting"
+  ],
+  "formatting_rules": [
+    "Front-matter block at top: title, description, tags (YAML-style)",
+    "SEO-structured markdown body",
+    "H2 for main sections, H3 for subsections"
+  ],
+  "cta_guidance": "Internal CTA to related blog content or product page. Use link placeholders for Webflow CMS."
+}

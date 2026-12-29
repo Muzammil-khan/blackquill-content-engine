@@ -13,6 +13,6 @@ Adapt:
 
 Leave brand names, product names and accepted technical terms alone, and list them.
 
-Check that claims and compliance still hold: a claim allowed in one country may not be in another, and a US statistic may mean little elsewhere. Banned phrases need checking in the new language too, which the script can't do. Translated text often runs longer, so check the platform limit again.
+Check that claims and compliance still hold: a claim allowed in one country may not be in another, and a US statistic may mean little elsewhere. Banned phrases need checking in the new language too, including their usual translations. Translated text often runs longer, so check the platform limit again.
 
 Deliver the full text, then the notable changes with reasons, terms kept as they were, cultural notes, and your confidence. Recommend a native reviewer when confidence is under 0.75, for sensitive topics or humour, for right-to-left languages, and for regulated content. Save as `final_<locale>.md`.

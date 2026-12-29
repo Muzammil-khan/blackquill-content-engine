@@ -1,0 +1,43 @@
+{
+  "label": "WordPress Post",
+  "channel": "blog",
+  "unit": "words",
+  "min_length": 600,
+  "max_length": 4000,
+  "hard_limit": false,
+  "draft_format": "HTML-ready content. 800–2000 words. <h2>/<h3> headings, <p> paragraphs. Include concrete examples. End with a clear CTA paragraph.",
+  "beats": [
+    "Hook intro — establish the tension or surprising claim",
+    "Problem or background context",
+    "Core insight / thesis",
+    "Section 1 — main point with example",
+    "Section 2 — supporting point",
+    "Section 3 — counter or nuance (optional)",
+    "Practical takeaway / how-to",
+    "Conclusion + CTA"
+  ],
+  "structure": [
+    "title",
+    "intro",
+    "body_sections",
+    "conclusion",
+    "cta"
+  ],
+  "tone_rules": [
+    "Optimised for readability with proper HTML heading hierarchy",
+    "Use <strong> sparingly for truly critical terms"
+  ],
+  "avoid_rules": [
+    "No raw markdown — use proper HTML tags",
+    "Avoid inline styles",
+    "No URL_PLACEHOLDER where the real URL is known; list any left over for the user"
+  ],
+  "formatting_rules": [
+    "HTML-ready content",
+    "<h2> and <h3> for section headings",
+    "<strong> for emphasis (not bold markdown)",
+    "<a href='URL_PLACEHOLDER'> for links",
+    "Wrap each section in <p> tags"
+  ],
+  "cta_guidance": "CTA as <a href='URL_PLACEHOLDER' class='cta-button'>CTA text</a>."
+}

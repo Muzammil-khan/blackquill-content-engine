@@ -10,4 +10,4 @@ Find the piece in `.blackquill/runs/` and reuse its brief, research and strategy
 
 **Repurpose for another channel.** Keep the brand context, research and angle. Change `content_type` and `platform` in the brief, make a new run folder, and pick the hook again, since what works on a blog rarely works on X. Then draft, review and format. Don't squeeze the original: a post should make one point from the article well, not summarise all of it.
 
-Run `bq.py check` on every changed final. Then follow "Learning" in `brand.md`: edits and rejections are the best evidence of what this brand really sounds like.
+Run the phrase, length and warning checks in `gate.md` on every changed final. Then follow "Learning" in `brand.md`: edits and rejections are the best evidence of what this brand really sounds like.

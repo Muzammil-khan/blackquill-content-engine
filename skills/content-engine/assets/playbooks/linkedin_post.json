@@ -1,0 +1,42 @@
+{
+  "label": "LinkedIn Post",
+  "channel": "linkedin",
+  "unit": "chars",
+  "min_length": 300,
+  "max_length": 3000,
+  "hard_limit": true,
+  "draft_format": "150–250 words. Short punchy paragraphs (1–3 lines). No markdown headers. Hook in the very first line. Space for 3–5 hashtags at the end.",
+  "beats": [
+    "Hook line — scroll-stopper, bold claim or question",
+    "Problem setup — 1–2 lines",
+    "Key insight or payoff",
+    "Evidence or example — 1–2 lines",
+    "CTA or engagement question"
+  ],
+  "structure": [
+    "hook",
+    "context",
+    "key_insight",
+    "practical_takeaway",
+    "soft_cta"
+  ],
+  "tone_rules": [
+    "Lead with a bold, specific first line — no 'I am excited to share'",
+    "Use short paragraphs (1-3 sentences) with line breaks for rhythm",
+    "Be concrete and specific — numbers, names, examples beat generalities",
+    "Close with a perspective or question that invites engagement"
+  ],
+  "avoid_rules": [
+    "Avoid excessive hashtag spam — 3-5 relevant hashtags max at the end",
+    "No markdown headers (##) — use line breaks and white space instead",
+    "No hype phrases: 'game-changing', 'revolutionary', 'synergy'",
+    "Do not open with 'I' — rearrange the sentence"
+  ],
+  "formatting_rules": [
+    "Max 3000 characters total",
+    "First line must be the hook — it appears before 'see more'",
+    "Separate paragraphs with a blank line",
+    "3-5 hashtags placed at the very end on their own line"
+  ],
+  "cta_guidance": "Soft CTA: ask a question, invite a comment, or share a resource link. Avoid hard-sell CTAs."
+}

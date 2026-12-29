@@ -15,7 +15,7 @@ Read the draft as our CEO would. Flag anything that sounds defensive...
 
 At the start of a pipeline run, look for these files. When you reach one, follow its instructions with everything produced so far, save the result as `<filename>_result.md` in the run folder, and use it in the stages that follow. If a stage fails, note it and carry on, as one broken extra shouldn't lose the piece.
 
-To switch off a built-in stage for good, the user can add a file named `disable.md` that lists the stage names. The final `check` always runs.
+To switch off a built-in stage for good, the user can add a file named `disable.md` that lists the stage names. The final gate always runs.
 
 A custom stage may send content to an outside service. The first time one would, tell the user what is sent and where, and get a yes.
 

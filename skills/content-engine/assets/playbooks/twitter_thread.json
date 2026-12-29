@@ -1,0 +1,37 @@
+{
+  "label": "Twitter / X Thread",
+  "channel": "twitter_x",
+  "unit": "chars",
+  "min_length": 560,
+  "max_length": 4200,
+  "hard_limit": false,
+  "draft_format": "Numbered thread. Write each tweet on its own line as '1/' '2/' etc. Each tweet ≤ 280 characters. Last tweet = CTA + [link].",
+  "beats": [
+    "Tweet 1 — hook (the big claim or question)",
+    "Tweets 2–N — one supporting point per tweet, each self-contained",
+    "Final tweet — CTA + link placeholder"
+  ],
+  "structure": [
+    "hook_tweet",
+    "context_tweet",
+    "body_tweets",
+    "summary_tweet",
+    "cta_tweet"
+  ],
+  "tone_rules": [
+    "Tweet 1 is your entire pitch — it must stand alone as compelling",
+    "Each tweet should end with a reason to read the next",
+    "Use concrete examples and numbers where possible"
+  ],
+  "avoid_rules": [
+    "Do not pad threads with filler tweets",
+    "Each tweet must be ≤ 280 characters",
+    "Do not duplicate ideas across tweets"
+  ],
+  "formatting_rules": [
+    "Number tweets: 1/ 2/ 3/ … N/",
+    "Each individual tweet ≤ 280 characters",
+    "Last tweet: summarise + CTA + link placeholder"
+  ],
+  "cta_guidance": "Final tweet: 'If this was useful, follow for more [topic]. Link in bio for [resource].'"
+}

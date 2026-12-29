@@ -1,0 +1,45 @@
+{
+  "label": "Medium Article",
+  "channel": "blog",
+  "unit": "words",
+  "min_length": 800,
+  "max_length": 3500,
+  "hard_limit": false,
+  "draft_format": "Full markdown. 800–2000 words. Use ## and ### headers for sections. Include concrete examples. End with a clear CTA paragraph.",
+  "beats": [
+    "Hook intro — establish the tension or surprising claim",
+    "Problem or background context",
+    "Core insight / thesis",
+    "Section 1 — main point with example",
+    "Section 2 — supporting point",
+    "Section 3 — counter or nuance (optional)",
+    "Practical takeaway / how-to",
+    "Conclusion + CTA"
+  ],
+  "structure": [
+    "headline",
+    "subtitle",
+    "intro",
+    "h2_sections",
+    "pull_quotes",
+    "conclusion",
+    "author_note"
+  ],
+  "tone_rules": [
+    "Medium rewards thoughtful, opinionated essays over listicles",
+    "Pull quotes should surface the most memorable insight",
+    "Author note humanises the piece and builds follower count"
+  ],
+  "avoid_rules": [
+    "Avoid clickbait headlines — Medium readers are discerning",
+    "No keyword stuffing",
+    "Do not start with a dictionary definition"
+  ],
+  "formatting_rules": [
+    "Clean markdown: ## for H2, ### for H3",
+    "Subtitle on second line after main title",
+    "Pull quotes with > blockquote syntax",
+    "Author note at end (italicised)"
+  ],
+  "cta_guidance": "End with a follow prompt and optional link to a newsletter, community, or related piece."
+}

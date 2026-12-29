@@ -1,0 +1,35 @@
+{
+  "label": "Facebook Post",
+  "channel": "facebook",
+  "unit": "chars",
+  "min_length": 100,
+  "max_length": 1000,
+  "hard_limit": false,
+  "draft_format": "50–100 words. 3–5 sentences. Conversational tone. End with a single question to drive comments. No markdown. 1–2 hashtags max.",
+  "beats": [
+    "Hook statement — punchy, relatable",
+    "Value or insight — 2–3 sentences",
+    "Engagement question — drives comments"
+  ],
+  "structure": [
+    "hook",
+    "story_or_value",
+    "question_or_cta"
+  ],
+  "tone_rules": [
+    "Conversational and community-oriented",
+    "Personal stories and behind-the-scenes content perform well",
+    "End with a question to drive comment engagement"
+  ],
+  "avoid_rules": [
+    "Avoid overly promotional language",
+    "No more than 2 hashtags",
+    "Do not use heavy markdown formatting"
+  ],
+  "formatting_rules": [
+    "Optimal length: 80-500 characters for feed posts",
+    "Plain text — minimal formatting",
+    "1-2 hashtags at end if used"
+  ],
+  "cta_guidance": "Ask a question to drive comments. Link posts perform best as link previews, not text URLs."
+}

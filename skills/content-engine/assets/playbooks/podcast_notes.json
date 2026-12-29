@@ -1,0 +1,29 @@
+{
+  "label": "Podcast Notes",
+  "channel": "podcast",
+  "unit": "words",
+  "min_length": 0,
+  "max_length": 0,
+  "hard_limit": false,
+  "draft_format": "Structured talking points. INTRO hook (1 story/question). MAIN POINTS (3–5 with sub-bullets). OUTRO summary + CTA. Not a word-for-word script.",
+  "beats": [
+    "Opening hook — story or provocative question",
+    "Main point 1 — with examples",
+    "Main point 2",
+    "Main point 3",
+    "Key takeaway — synthesise",
+    "Outro + CTA"
+  ],
+  "structure": [
+    "intro_hook",
+    "main_points",
+    "takeaway",
+    "outro_cta"
+  ],
+  "tone_rules": [],
+  "avoid_rules": [],
+  "formatting_rules": [
+    "Talking points with sub-bullets, not a word-for-word script"
+  ],
+  "cta_guidance": "One spoken CTA in the outro."
+}

@@ -6,6 +6,6 @@ Keep the core message, the facts and the brand voice. Change what each reader ca
 
 Test each version: if you swapped the persona names, would anyone notice? If not, the change is only cosmetic.
 
-For each, give the complete, publishable text, then the persona, what changed and why it should land with them. New framing can bring new claims, so run the fact check on anything that wasn't in the original, and `bq.py check` on each version.
+For each, give the complete, publishable text, then the persona, what changed and why it should land with them. New framing can bring new claims, so run the fact check on anything that wasn't in the original, and the phrase and length checks in `gate.md` on each version.
 
 Save as `final_<persona-slug>.md` in the run folder.

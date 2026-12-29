@@ -1,0 +1,33 @@
+{
+  "label": "Twitter / X Post",
+  "channel": "twitter_x",
+  "unit": "chars",
+  "min_length": 60,
+  "max_length": 280,
+  "hard_limit": true,
+  "draft_format": "Single tweet. Maximum 280 characters including spaces. Punchy. 1–2 hashtags max.",
+  "beats": [
+    "Single punchy claim, insight, or question",
+    "Optional: supporting stat or contrast"
+  ],
+  "structure": [
+    "hook_or_claim",
+    "optional_punchline"
+  ],
+  "tone_rules": [
+    "Be direct and punchy — every word must earn its place",
+    "Strong opinions outperform hedged statements on X",
+    "Use plain language — no jargon unless the audience is highly technical"
+  ],
+  "avoid_rules": [
+    "Do not use more than 2 hashtags",
+    "No thread numbering in a single tweet",
+    "Avoid filler phrases: 'Just wanted to say', 'Hot take:'"
+  ],
+  "formatting_rules": [
+    "Hard limit: 280 characters including spaces and URL",
+    "No markdown — plain text only",
+    "1-2 hashtags max, placed at end if used"
+  ],
+  "cta_guidance": "Optional: link or reply prompt. Keep it implicit — state the idea, let the reply come naturally."
+}

@@ -4,7 +4,7 @@ Review something that already exists against the brand's standards and general q
 
 Score 0 to 1: brand voice, clarity, engagement, CTA effectiveness, SEO alignment (web content only) and completeness. The overall score is their average. Grades: A from 0.9, B from 0.75, C from 0.6, D from 0.45, F below.
 
-Also run `bq.py check` on the text with `--brand` and `--type` to catch banned phrases, forbidden claims and length problems.
+Also run the phrase, length and warning checks in `gate.md` on the text, to catch what a careful read misses.
 
 Report in this order:
 

@@ -1,0 +1,39 @@
+{
+  "label": "Video Script",
+  "channel": "video",
+  "unit": "words",
+  "min_length": 300,
+  "max_length": 2500,
+  "hard_limit": false,
+  "draft_format": "Written as spoken dialogue. Mark pauses as [PAUSE]. Mark visuals as [B-ROLL: description]. 150–300 words per minute of video.",
+  "beats": [
+    "Hook — first 10 seconds, big claim or question",
+    "Problem setup — why this matters",
+    "Solution reveal",
+    "Proof/examples — 2–3 specific cases",
+    "CTA — clear next step"
+  ],
+  "structure": [
+    "hook_first_5s",
+    "intro",
+    "main_points",
+    "cta",
+    "outro"
+  ],
+  "tone_rules": [
+    "Write for the ear, not the eye — short sentences, natural speech rhythm",
+    "Hook in the first 5 seconds — state the payoff upfront",
+    "Use direct address ('you') throughout"
+  ],
+  "avoid_rules": [
+    "No long complex sentences — viewer comprehension drops",
+    "Avoid jargon without immediate plain-language follow-up",
+    "No more than 3 main points for videos under 5 minutes"
+  ],
+  "formatting_rules": [
+    "[HOOK] [INTRO] [POINT 1] [POINT 2] [POINT 3] [CTA] [OUTRO] markers",
+    "Indicate pauses: [pause] or (beat)",
+    "Bold key phrases the presenter should emphasise"
+  ],
+  "cta_guidance": "Verbal CTA at 80% through the video + screen CTA at the end. Subscribe/follow/link in description."
+}

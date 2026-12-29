@@ -7,7 +7,7 @@ description: BlackQuill, a brand-aware content engine that writes, checks and pl
 
 Good content is a process rather than one prompt: understand the brand, find real evidence, choose an angle, draft, then check the draft against rules that can't be argued with. You are the orchestrator. Each stage below has a reference file holding that specialist's instructions. Read a stage's file when you reach it, and only for the stages you run.
 
-`<skill>` below means the directory this file is in. Open the plugin's files with your file-reading tool, several at once, instead of `cat`, `ls` or `cd` in a shell: the plugin usually sits outside the user's project, where shell access is often blocked. Run the script as one plain command with its full path, from the user's folder, with no variables or chained commands.
+`<skill>` below means the directory this file is in. Open the plugin's files with your file-reading tool, several at once, instead of a shell: the plugin usually sits outside the user's project, where shell access is often blocked.
 
 ## Pick the route
 
@@ -46,30 +46,19 @@ Run it start to finish without stopping for approval between stages. The user ap
 
 If `.blackquill/stages/` exists, the user has added their own stages: read `references/custom-stages.md` before you start.
 
-Only if the user asks for something quick, run stages 1, 2, 5, 7 and 11 with the final `check`, and say which checks were skipped. Compliance (stage 10) is never one of them: a short post for a regulated brand carries the same risk as a long one.
+Only if the user asks for something quick, run stages 1, 2, 5, 7 and 11 with the final gate, and say which checks were skipped. Compliance (stage 10) is never one of them: a short post for a regulated brand carries the same risk as a long one.
 
-**The review loop (stages 7 to 9).** After each draft, do the fact check and QA, then run the gate:
-
-```
-python <skill>/scripts/bq.py check draft_v1.md --brand BRAND.json --brief brief.json --facts facts_v1.json --qa qa_v1.json
-```
+**The review loop (stages 7 to 9).** After each draft, do the fact check and QA, then the gate in `references/gate.md`: exact searches for banned phrases and claims, a real length count, and the score worked out against the brand's bar. Save it as `gate_v1.json`.
 
 The gate's verdict wins over your own opinion of the draft. If it fails, write the next draft from its `blocking` list first and the QA fixes second. Allow two revisions. If the draft still fails, take the best one forward and tell the user plainly what is unresolved. Never raise a score to get past the gate.
 
-A writer is a poor judge of their own draft. If you can use subagents, give one fresh reviewer the draft, the working files and the paths of `fact-check.md`, `qa.md` and, when it applies, `compliance.md`, and have it return the reports. Otherwise review in a separate pass, reading the draft as a stranger would.
+A writer is a poor judge of their own draft. If you can use subagents, give one fresh reviewer the draft, the working files and the paths of `fact-check.md`, `qa.md`, `gate.md` and, when it applies, `compliance.md`, and have it return the reports. Otherwise review in a separate pass, reading the draft as a stranger would.
 
-**After compliance or formatting changes the text**, run `check` again on `final.md`, because a rewrite can bring back a banned phrase or go over a limit.
+**After compliance or formatting changes the text**, run the gate's phrase, length and warning checks again on `final.md`, because a rewrite can bring back a banned phrase or go over a limit.
 
-## The helper script
+## Playbooks
 
-`<skill>/scripts/bq.py` needs only Python 3, with no packages:
-
-- `voice BRAND.json` turns the brand's sliders and rules into numbered writing rules
-- `playbook TYPE` prints one format's length, structure and rules. Without a type it lists them all
-- `headlines FILE --type TYPE` ranks headline variants
-- `check DRAFT --brand FILE ...` runs the hard rules and the quality gate
-
-If Python isn't available, read the JSON files in `<skill>/assets/` and the logic in `bq.py`, apply them by hand, and say the checks were manual.
+Each format's length, structure and rules are in `<skill>/assets/playbooks/<content_type>.json`. Read only the one you need. If the user's `.blackquill/playbooks.json` has an entry with that name, its fields replace the bundled ones, and an entry with a new name is a format of their own.
 
 ## Where files live
 
