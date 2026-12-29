@@ -1,31 +1,16 @@
-<img src=".claude-plugin/icon.png" alt="BlackQuill logo: a white letter B with a quill" width="120">
+![BlackQuill logo: a white letter B with a quill](images/logo.png)
 
 # BlackQuill content engine
 
 A plugin that takes a content request through the steps a good content team would: a brief, your brand voice, research, strategy, headline testing, drafting, fact-checking, QA scoring, compliance and platform formatting. You get a finished piece to approve, with anything unverified pointed out.
 
-No server, database or API keys. It runs inside Claude and keeps its files in a `.blackquill/` folder in your project.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add Muzammil-khan/blackquill-content-engine
-/plugin install blackquill@blackquill
-```
-
-To try a local copy for one session without installing:
-
-```
-claude --plugin-dir path/to/blackquill-content-engine
-```
+No server, database or sign-up. It works inside Claude and keeps its files in a `.blackquill/` folder in your project.
 
 ## Use
 
-Just ask, or start with `/blackquill:content-engine`.
+Just ask. To be sure Claude uses the plugin, name it: "Use BlackQuill to write..."
 
-- "Set up my brand from https://example.com"
+- "Set up my brand from our website"
 - "Write a LinkedIn post about why we dropped annual contracts"
 - "Write an SEO article on choosing a payroll provider"
 - "Turn that article into an X thread"
@@ -54,7 +39,7 @@ It supports LinkedIn, X posts and threads, Instagram, Facebook, blog and SEO art
 
 ## What it runs, reads and sends
 
-- **Runs:** no code of its own. The plugin is written instructions and JSON data, with no scripts, hooks, background processes or MCP servers. Claude may use its own tools to search or count the words in a draft, under your usual permissions.
+- **Runs:** no code of its own. The plugin is only written instructions and JSON data. It has no scripts or servers, and nothing runs in the background. Claude may use its own tools to search or count the words in a draft, under your usual permissions.
 - **Saves:** brand profiles, drafts, research, reviews and, if you agree, style examples, as plain files in `.blackquill/` in your project. They stay there until you delete them. The plugin's author receives nothing: no analytics, no accounts, no tracking.
 - **Looks things up:** Claude may search the web and open pages to research a topic, check a claim or read a website you name. Search terms can include your topic or brand name. It uses tools you have connected, such as a keyword tool, only if you ask or agree. All of this goes through Claude's own tools and permissions.
 - **Publishes:** nothing, unless you ask Claude to post through a tool you have connected.
@@ -74,7 +59,7 @@ Avoid putting confidential or personal information in brand profiles unless you 
 
 | Problem | Try this |
 |---|---|
-| Claude answers without using the plugin | Start your message with `/blackquill:content-engine` |
+| Claude answers without using the plugin | Name it in your request, such as "Use BlackQuill to write a LinkedIn post" |
 | It writes in a generic voice | Ask "Set up my brand" and give it your website or a few writing samples |
 | It uses the wrong brand | Name the brand in your request, or check the files in `.blackquill/brands/` |
 | It remembers a style rule you no longer want | Ask Claude to remove it, or delete it from the brand's file |
@@ -94,4 +79,4 @@ The plugin's author receives none of your data. See the [Privacy](PRIVACY.md) pa
 
 BlackQuill is an independent project. It isn't made, sponsored or endorsed by Anthropic.
 
-Copyright 2026 Muzammil Khan. Licensed under the [Apache License 2.0](LICENSE). The license doesn't grant rights to the BlackQuill name or logo.
+Copyright 2026 Muzammil Khan. Licensed under the Apache License 2.0. It doesn't grant rights to the BlackQuill name or logo.

@@ -18,7 +18,7 @@ The plugin doesn't ask for personal data and doesn't need it. If you include som
 
 ## Where data can go
 
-- **Anthropic:** Claude processes your requests and files under your own agreement with Anthropic. See [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy).
+- **Anthropic:** Claude processes your requests and files under your own agreement with Anthropic. Anthropic's own privacy policy, on its website, explains how it handles them.
 - **Web searches and pages:** Claude may search the web or open pages for research and fact-checking. Search terms can include your topic or brand name.
 - **Tools you connect:** if you ask or agree for Claude to use one, such as a keyword or publishing tool, it receives what is needed for that request. Its own privacy policy applies.
 - **Your own custom stages:** you can add steps that send content to another service. None are included. Claude is told to say what would be sent and where, and to get your yes, the first time.
@@ -33,4 +33,4 @@ The plugin isn't intended for anyone under 18.
 
 ## Changes and questions
 
-Changes to this page appear here with a new date. For questions, [open an issue on GitHub](https://github.com/Muzammil-khan/blackquill-content-engine/issues). Issues are public, so please leave out personal details.
+Changes to this page appear here with a new date. For questions, open an issue in the plugin's GitHub repository. Issues are public, so please leave out personal details.

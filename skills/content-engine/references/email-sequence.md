@@ -12,7 +12,7 @@ For each email:
 - preview text, 40 to 90 characters, adding to the subject instead of repeating it
 - body, in the brand voice
 - one CTA: the button text and where it leads
-- any personalization tokens, such as `{{first_name}}`, that the user's email tool must fill
+- any merge fields, such as `{{first_name}}`, that the user's email tool must fill
 
 Then add a short note on why the sequence is built this way, and what should take someone out of it (they bought, replied or unsubscribed).
 

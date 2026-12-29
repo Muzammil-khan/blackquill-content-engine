@@ -7,7 +7,7 @@ description: Writes, edits, checks and plans marketing and editorial content in 
 
 Good content is a process rather than one prompt: understand the brand, find real evidence, choose an angle, draft, then check the draft against rules that can't be argued with. You are the orchestrator. Each stage below has a reference file holding that specialist's instructions. Read a stage's file when you reach it, and only for the stages you run.
 
-`<skill>` below means the directory this file is in. Open the plugin's files with your file-reading tool, several at once, instead of a shell: the plugin usually sits outside the user's project, where shell access is often blocked.
+`<skill>` below means the directory this file is in. Open the plugin's files with your file-reading tool, several at once.
 
 ## Pick the route
 
@@ -52,7 +52,7 @@ Only if the user asks for something quick, run stages 1, 2, 5, 7 and 11 with the
 
 The gate's verdict wins over your own opinion of the draft. If it fails, write the next draft from its `blocking` list first and the QA fixes second. Allow two revisions. If the draft still fails, take the best one forward and tell the user plainly what is unresolved. Never raise a score to get past the gate.
 
-A writer is a poor judge of their own draft. If you can use subagents, give one fresh reviewer the draft, the working files and the paths of `fact-check.md`, `qa.md`, `gate.md` and, when it applies, `compliance.md`, and have it return the reports. Otherwise review in a separate pass, reading the draft as a stranger would.
+A writer is a poor judge of their own draft. So review in a separate pass: reread the saved draft from the top as a stranger would, with `fact-check.md`, `qa.md`, `gate.md` and, when it applies, `compliance.md` open. Look for reasons it should fail before you score it. When you deliver, say that you reviewed your own draft, so the user knows to read it too.
 
 **After compliance or formatting changes the text**, run the gate's phrase, length and warning checks again on `final.md`, because a rewrite can bring back a banned phrase or go over a limit.
 

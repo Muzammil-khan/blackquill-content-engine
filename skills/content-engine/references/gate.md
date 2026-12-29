@@ -16,7 +16,7 @@ Search the file, ignoring case, for every entry in the brand's `banned_phrases` 
 
 Compare the text with the playbook's `min_length` and `max_length`, in its `unit`.
 
-- **How to count:** use a counting tool or command if one is available, counting characters and not bytes. A search tool that counts matches works too: a multiline search for `[\s\S]` in count mode gives the number of characters. Count only what gets published, without file headers or notes, and leave HTML tags out of a word count. Spaces, line breaks, emoji and hashtags count as characters.
+- **How to count:** use a counting tool if one is available, counting characters and not bytes. A search tool that counts matches works too: a multiline search for `[\s\S]` in count mode gives the number of characters. Count only what gets published, without file headers or notes, and leave HTML tags out of a word count. Spaces, line breaks, emoji and hashtags count as characters.
 - **If you can't count exactly:** don't state a number as fact. Tell the user it is an estimate, and when the text is within 10% of a hard limit, shorten it until it is clearly under.
 - Over the maximum **blocks** when the playbook has `hard_limit`, and is a warning otherwise. Under the minimum is a warning.
 - In an X thread, each numbered post has its own limit of 280 characters, its number included. Count every post. One over the limit **blocks**.
