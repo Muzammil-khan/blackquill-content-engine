@@ -1,5 +1,3 @@
-![BlackQuill logo: a white letter B with a quill](images/logo.png)
-
 # BlackQuill content engine
 
 A plugin that takes a content request through the steps a good content team would: a brief, your brand voice, research, strategy, headline testing, drafting, fact-checking, QA scoring, compliance and platform formatting. You get a finished piece to approve, with anything unverified pointed out.
