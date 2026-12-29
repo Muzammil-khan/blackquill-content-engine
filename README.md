@@ -69,6 +69,10 @@ Avoid putting confidential or personal information in brand profiles unless you 
 - QA scores are Claude's judgement. Use them to compare drafts, not to predict results.
 - The compliance review catches common problems. It isn't legal advice.
 
+## Privacy
+
+The plugin's author receives none of your data. See the [Privacy](PRIVACY.md) page for what is read, what is saved and where it can go.
+
 ## License
 
 Copyright 2026 Muzammil Khan. Licensed under the [Apache License 2.0](LICENSE). The license doesn't grant rights to the BlackQuill name or logo.

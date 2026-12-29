@@ -1,13 +1,14 @@
 {
   "name": "blackquill",
   "displayName": "BlackQuill",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Brand-aware content engine: brief, research, strategy, draft, fact-check, QA and platform formatting for posts, articles, emails, campaigns and more, in your brand's voice.",
   "author": {
     "name": "Muzammil Khan"
   },
   "homepage": "https://github.com/Muzammil-khan/blackquill-content-engine",
   "repository": "https://github.com/Muzammil-khan/blackquill-content-engine",
+  "privacyPolicyUrl": "https://github.com/Muzammil-khan/blackquill-content-engine/blob/main/PRIVACY.md",
   "license": "Apache-2.0",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
